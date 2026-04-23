@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Stationery Shop</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            background: linear-gradient(120deg, #f8fafc 0%, #e0e7ff 100%);
+        }
+        .about-hero {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            gap: 2rem;
+            padding: 2.5rem 0 2rem;
+        }
+        .about-hero-img {
+            position: relative;
+            flex: 1 1 320px;
+            max-width: 400px;
+            min-width: 260px;
+        }
+        .about-hero-img img {
+            width: 100%;
+            border-radius: 18px;
+            box-shadow: 0 8px 32px rgba(30, 41, 59, 0.18);
+            object-fit: cover;
+        }
+        .about-hero-overlay {
+            position: absolute;
+            top: 16px;
+            left: 16px;
+            background: rgba(37, 99, 235, 0.85);
+            color: #fff;
+            padding: 0.5rem 1.2rem;
+            border-radius: 12px;
+            font-weight: 600;
+            font-size: 1.1rem;
+            box-shadow: 0 2px 8px rgba(30, 41, 59, 0.12);
+        }
+        .about-hero-content {
+            flex: 2 1 320px;
+            min-width: 260px;
+        }
+        .about-hero-content h1 {
+            font-size: 2rem;
+            margin-bottom: 0.7rem;
+            color: #1d3557;
+        }
+        .about-hero-content p {
+            color: #374151;
+            margin-bottom: 1.2rem;
+        }
+        .about-hero-content .cta-btn {
+            background: #2563eb;
+            color: #fff;
+            border: none;
+            padding: 0.7rem 1.6rem;
+            border-radius: 8px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            box-shadow: 0 2px 8px rgba(37, 99, 235, 0.13);
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        .about-hero-content .cta-btn:hover {
+            background: #1d4ed8;
+        }
+        .about-section, .journey-section, .choose-section, .products-section, .testimonial-section {
+            background: #fff;
+            border-radius: 16px;
+            box-shadow: 0 4px 18px rgba(30, 41, 59, 0.08);
+            margin: 2rem auto;
+            padding: 2rem 1.5rem;
+            max-width: 900px;
+        }
+        .about-section h2, .journey-section h2, .choose-section h2, .products-section h2, .testimonial-section h2 {
+            color: #2563eb;
+            margin-bottom: 0.7rem;
+        }
+        .choose-list, .products-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.2rem;
+            margin-top: 1rem;
+        }
+        .choose-list li, .products-list li {
+            background: #f1f5f9;
+            border-radius: 10px;
+            padding: 0.8rem 1.2rem;
+            box-shadow: 0 2px 8px rgba(30, 41, 59, 0.06);
+            font-size: 1.05rem;
+            display: flex;
+            align-items: center;
+            gap: 0.7rem;
+        }
+        .choose-list li span, .products-list li span {
+            font-size: 1.3rem;
+        }
+        .tagline {
+            text-align: center;
+            font-size: 1.2rem;
+            color: #1d3557;
+            margin: 2.5rem 0 1.5rem;
+            font-weight: 600;
+        }
+        .testimonial-section {
+            text-align: center;
+        }
+        .testimonial-card {
+            display: inline-block;
+            background: #f8fafc;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(30, 41, 59, 0.07);
+            padding: 1.2rem 1.5rem;
+            margin: 1rem 0.5rem 0 0.5rem;
+            max-width: 320px;
+        }
+        .testimonial-card p {
+            font-style: italic;
+            color: #374151;
+        }
+        .testimonial-card .customer {
+            margin-top: 0.7rem;
+            font-weight: 600;
+            color: #2563eb;
+        }
+        @media (max-width: 800px) {
+            .about-hero {
+                flex-direction: column;
+                gap: 1.2rem;
+            }
+            .about-section, .journey-section, .choose-section, .products-section, .testimonial-section {
+                padding: 1.2rem 0.7rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container navbar-flex">
+            <div class="navbar-left">
+                <a class="brand-link" href="index.html">
+                    <img class="brand-logo" src="logo-std.png" alt="Stationery Shop logo">
+                </a>
+            </div>
+            <div class="navbar-center">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="categories.html">Categories</a></li>
+                    <li><a class="active" href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="cart.html">Cart</a></li>
+                </ul>
+            </div>
+            <div class="navbar-right">
+                <span class="nav-username">Hi, admin</span>
+                <button class="btn nav-logout-btn">Logout</button>
+            </div>
+        </div>
+    </nav>
+
+    <section class="about-hero container">
+        <div class="about-hero-img">
+            <img src="shop-image.jpg" alt="Our Stationery Shop">
+            <div class="about-hero-overlay">10+ Years Trusted Shop</div>
+        </div>
+        <div class="about-hero-content">
+            <h1>Serving Customers for 10+ Years – Now Online</h1>
+            <p>We started as a small local shop, and today, we are proud to serve students, teachers, and office workers both in our community and online. Your trust has made us a household name for all stationery needs.</p>
+            <button class="cta-btn" onclick="window.location.href='products.html'">Shop Now</button>
+        </div>
+    </section>
+
+    <section class="about-section">
+        <h2>Our Story</h2>
+        <p>
+            More than a decade ago, our journey began in a cozy corner of the neighborhood. With a few shelves and a big dream, we opened our doors to students and families looking for quality stationery. Over the years, thanks to your support, we have grown into a trusted shop known for genuine products and friendly service. Today, we continue our tradition of care and honesty, now bringing our shop to your screens.
+        </p>
+    </section>
+
+    <section class="journey-section">
+        <h2>Our Journey</h2>
+        <p>
+            For over 10 years, we have built strong relationships with our customers. We remember the faces of children who bought their first notebooks, and now see them return as college students or young professionals. Our shop is more than a business – it is a part of the community, always ready to help with a smile.
+        </p>
+    </section>
+
+    <section class="choose-section">
+        <h2>Why Choose Us?</h2>
+        <ul class="choose-list">
+            <li><span>✅</span> Trusted for 10+ years</li>
+            <li><span>📦</span> Genuine products</li>
+            <li><span>😊</span> Friendly, personal service</li>
+            <li><span>🤝</span> Customer-first approach</li>
+        </ul>
+    </section>
+
+    <section class="products-section">
+        <h2>What We Offer</h2>
+        <ul class="products-list">
+            <li><span>📚</span> School stationery</li>
+            <li><span>🖊️</span> Pens, pencils & art supplies</li>
+            <li><span>🗂️</span> Office materials</li>
+            <li><span>💸</span> Affordable pricing</li>
+            <li><span>📦</span> Bulk orders for schools & offices</li>
+        </ul>
+    </section>
+
+    <div class="tagline">
+        From school days to office work — we are always with you.
+    </div>
+
+    <section class="testimonial-section">
+        <h2>What Our Customers Say</h2>
+        <div class="testimonial-card">
+            <p>“I have been buying from this shop since my school days. The owner is always helpful and the products are genuine.”</p>
+            <div class="customer">– Priya S., Student</div>
+        </div>
+        <div class="testimonial-card">
+            <p>“Best place for all office supplies. They even helped me with bulk orders for my company.”</p>
+            <div class="customer">– Mr. Sharma, Office Manager</div>
+        </div>
+    </section>
+
+</script>
+    <script>
+        // Replace with your real shop image filename
+        document.querySelector('.about-hero-img img').src = 'shop-image.jpg';
+        // Ensure logout button works if script.js is not loaded early enough
+        document.addEventListener('DOMContentLoaded', function() {
+            var logoutBtn = document.querySelector('.nav-logout-btn');
+            if (logoutBtn) {
+                logoutBtn.addEventListener('click', function() {
+                    localStorage.removeItem('token');
+                    localStorage.removeItem('role');
+                    localStorage.removeItem('username');
+                    window.location.href = 'auth.html';
+                });
+            }
+        });
+    </script>
+</body>
+</html>
+        <p>&copy; 2026 Online Stationery Shop</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
